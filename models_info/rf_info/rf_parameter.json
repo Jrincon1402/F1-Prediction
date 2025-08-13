@@ -1,0 +1,80 @@
+{
+  "timestamp": "2025-07-06T20:27:32.918127",
+  "model_type": "RandomForestRegressor",
+  "hyperparameters": {
+    "n_estimators": 100,
+    "max_depth": 5,
+    "min_samples_split": 7,
+    "min_samples_leaf": 6,
+    "max_features": "sqrt",
+    "random_state": 42
+  },
+  "optimization_history": {
+    "method": "Optuna",
+    "best_score": -18.476901563951973,
+    "total_trials": 200,
+    "cv_folds": 5,
+    "time_seconds": 27.317304849624634,
+    "direction": "minimize"
+  },
+  "feature_names": [
+    "grid_position",
+    "best_gap_to_pole",
+    "driver_win_percentage",
+    "driver_podium_percentage",
+    "driver_dnf_rate",
+    "qualifying_progression",
+    "teammate_quali_gap",
+    "driver_season_avg_position",
+    "team_avg_race_position",
+    "driver_recent_form",
+    "team_championship_position"
+  ],
+  "target_name": "final_position",
+  "feature_importance": [
+    {
+      "feature": "best_gap_to_pole",
+      "importance": 0.23920616535596673
+    },
+    {
+      "feature": "grid_position",
+      "importance": 0.21667570330688854
+    },
+    {
+      "feature": "qualifying_progression",
+      "importance": 0.12513619006821586
+    },
+    {
+      "feature": "driver_podium_percentage",
+      "importance": 0.10757024487096299
+    },
+    {
+      "feature": "driver_win_percentage",
+      "importance": 0.08692458010359357
+    },
+    {
+      "feature": "driver_season_avg_position",
+      "importance": 0.0709989205877746
+    },
+    {
+      "feature": "driver_dnf_rate",
+      "importance": 0.03694254708513036
+    },
+    {
+      "feature": "team_championship_position",
+      "importance": 0.03333820923994775
+    },
+    {
+      "feature": "driver_recent_form",
+      "importance": 0.03200396136379175
+    },
+    {
+      "feature": "teammate_quali_gap",
+      "importance": 0.026093898046841892
+    },
+    {
+      "feature": "team_avg_race_position",
+      "importance": 0.02510957997088601
+    }
+  ]
+}

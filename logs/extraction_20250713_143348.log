@@ -1,0 +1,9 @@
+2025-07-13 14:33:48,522 - F1DataExtractor - INFO - Directorios configurados: D:\DOCUMENTOS\Bootcamp\Final_project\prediccion_f1\data\raw\sessions
+2025-07-13 14:33:48,525 - F1DataExtractor - INFO - FastF1 configurado con cache: D:\DOCUMENTOS\Bootcamp\Final_project\prediccion_f1\data\cache
+2025-07-13 14:33:48,533 - F1DataExtractor - INFO - F1CompleteDataExtractor inicializado
+2025-07-13 14:33:48,533 - F1DataExtractor - INFO - ================================================================================
+2025-07-13 14:33:48,536 - F1DataExtractor - INFO - ================================================================================
+2025-07-13 14:33:48,542 - F1DataExtractor - INFO - 
+============================================================
+2025-07-13 14:33:48,639 - F1DataExtractor - INFO - CARRERA 1/1: British_Grand_Prix
+2025-07-13 14:33:48,639 - F1DataExtractor - INFO - ============================================================
